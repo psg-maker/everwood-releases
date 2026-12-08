@@ -12,6 +12,10 @@ EVERWOOD는 Windows 바탕화면 위에 떠오르는 픽셀 마을입니다. 컴
 
 > 1차 MVP 시험판(0.1.0)입니다. 버그나 어색한 부분이 있을 수 있어요.
 
+> 💬 **여러분의 피드백은 언제나 환영입니다!** 사소한 것도 자유롭게 남겨 주세요.
+> 👉 **[피드백 남기기](https://github.com/psg-maker/everwood/issues/new/choose)** · [지금까지 받은 피드백과 수정 현황](https://github.com/psg-maker/everwood/issues?q=label%3Afeedback)
+> GitHub 계정이 필요하고, 작성자 아이디는 공개돼요. 이름을 남기기 싫으면 저에게 직접 보내 주세요(qkrtjdrms1@gmail.com). 제가 대신 올려 드릴게요.
+
 ---
 
 ## ⬇️ 다운로드
@@ -116,7 +120,7 @@ EVERWOOD는 Windows 바탕화면 위에 떠오르는 픽셀 마을입니다. 컴
 
 ## 📮 문의 · 버그 제보
 
-이 저장소의 **[Issues](https://github.com/psg-maker/everwood-releases/issues)**에 남겨 주세요. 어떤 상황에서 생겼는지와 화면 캡처를 같이 주시면 큰 도움이 됩니다.
+**[피드백 남기기](https://github.com/psg-maker/everwood/issues/new/choose)**에서 🐞 버그 신고 · 💡 기능 제안 · 💬 사용 소감 중 하나를 골라 남겨 주세요. 어떤 상황에서 생겼는지와 화면 캡처를 같이 주시면 큰 도움이 됩니다.
 
-> 이 저장소는 설치 파일 배포용입니다. 소스 코드는 공개하지 않습니다.
+> 이 저장소는 설치 파일 배포용입니다. 소스 코드는 [psg-maker/everwood](https://github.com/psg-maker/everwood)에 공개되어 있습니다.
 > 이 앱은 온톨로지 규칙과 7차원 욕구 벡터로 움직이는, AI 모델이 없는 자율 문명 시뮬레이터입니다.
